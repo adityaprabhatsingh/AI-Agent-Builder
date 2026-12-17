@@ -20,7 +20,7 @@ export default async function SignInPage() {
             <Logo showLabel={false} href="/login" />
           </div>
           <CardTitle>Welcome back</CardTitle>
-          <CardDescription>Sign in to continue to Agent Builder</CardDescription>
+          <CardDescription>Sign in to continue to AgentForge</CardDescription>
         </CardHeader>
         <CardContent>
           <SignInForm />

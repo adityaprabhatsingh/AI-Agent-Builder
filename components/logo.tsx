@@ -13,14 +13,14 @@ export function Logo({ className, showLabel = true, href = "/" }: LogoProps) {
     <>
       <Image
         src="/logo.svg"
-        alt="Agent Builder"
+        alt="AgentForge"
         width={36}
         height={36}
         className="size-9 shrink-0 rounded-lg"
         priority
       />
       {showLabel ? (
-        <span className="font-heading text-lg font-medium">Agent Builder</span>
+        <span className="font-heading text-lg font-medium">AgentForge</span>
       ) : null}
     </>
   );

@@ -23,7 +23,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Agent Builder",
+  title: "AgentForge",
   description: "Build, test, and run AI agents with a visual workflow builder.",
 };
 
